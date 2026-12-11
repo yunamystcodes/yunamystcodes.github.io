@@ -3,6 +3,7 @@
     "10THCHAMPCOMEUP",
     "20EOSEOOSEYOSWC26",
     "2611RTABATTLE08",
+    "DEC26REWARDS",
     "DECSW2026Y5P",
     "NOVSW2026T3V",
     "S11GOWINNERGO",
@@ -10,6 +11,7 @@
     "SWCLEGACYC0NTINUES"
   ],
   "expired": [
+    "",
     "000SLOT",
     "0SUNDAYSMON22",
     "1008NYCAMERICAS",
@@ -339,11 +341,12 @@
     "YYDSSWC26ZAN",
     "ZANLA2022SWC"
   ],
-  "updated_at": "2026-12-11T16:30:33Z",
+  "updated_at": "2026-12-11T17:46:56Z",
   "rewards": {
     "10THCHAMPCOMEUP": [],
     "20EOSEOOSEYOSWC26": [],
     "2611RTABATTLE08": [],
+    "DEC26REWARDS": [],
     "DECSW2026Y5P": [],
     "NOVSW2026T3V": [],
     "S11GOWINNERGO": [],
@@ -358,6 +361,9 @@
       "sw-teams"
     ],
     "2611RTABATTLE08": [
+      "sw-teams"
+    ],
+    "DEC26REWARDS": [
       "sw-teams"
     ],
     "DECSW2026Y5P": [
