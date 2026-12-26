@@ -12,9 +12,11 @@
     "SWC1NTOTHELEG4CY",
     "SWCLEGACYC0NTINUES",
     "THANKU26SEEYOU27",
-    "WELCOMEBACKLTS39"
+    "WELCOMEBACKLTS39",
+    "XM4SP4RTY2026"
   ],
   "expired": [
+    "",
     "000SLOT",
     "0SUNDAYSMON22",
     "1008NYCAMERICAS",
@@ -344,7 +346,7 @@
     "YYDSSWC26ZAN",
     "ZANLA2022SWC"
   ],
-  "updated_at": "2026-12-26T10:15:04Z",
+  "updated_at": "2026-12-26T14:44:41Z",
   "rewards": {
     "10THCHAMPCOMEUP": [],
     "2027HAOYUNGTGT": [],
@@ -358,7 +360,8 @@
     "SWC1NTOTHELEG4CY": [],
     "SWCLEGACYC0NTINUES": [],
     "THANKU26SEEYOU27": [],
-    "WELCOMEBACKLTS39": []
+    "WELCOMEBACKLTS39": [],
+    "XM4SP4RTY2026": []
   },
   "sources": {
     "10THCHAMPCOMEUP": [
@@ -398,6 +401,9 @@
       "sw-teams"
     ],
     "WELCOMEBACKLTS39": [
+      "sw-teams"
+    ],
+    "XM4SP4RTY2026": [
       "sw-teams"
     ]
   },
