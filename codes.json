@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:40:55Z",
+  "updated": "2026-12-27T20:10:40Z",
   "source_count": 5,
   "successful_sources": 2,
   "rule": "somente códigos atualmente ativos; novos códigos adicionados automaticamente; códigos expirados removidos automaticamente; se todas as fontes falharem, a última lista válida é preservada",
