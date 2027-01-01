@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31T21:55:37Z",
-  "source_count": 12,
-  "successful_sources": 9,
-  "rule": "códigos expirados removidos por data de validade ou confirmação em pelo menos duas fontes independentes; histórico impede que códigos expirados reapareçam",
+  "updated": "2027-01-01T00:17:07Z",
+  "source_count": 5,
+  "successful_sources": 2,
+  "rule": "somente códigos atualmente ativos; novos códigos adicionados automaticamente; códigos expirados removidos automaticamente; se todas as fontes falharem, a última lista válida é preservada",
   "codes": [
     "10THCHAMPCOMEUP",
     "2027HAOYUNGTGT",
@@ -13,6 +13,7 @@
     "NOVSW2026T3V",
     "S11GOWINNERGO",
     "SMILES27SUMN",
+    "SW1AQJAN2027",
     "SW2026XMASHOHOHO",
     "SWC1NTOTHELEG4CY",
     "SWCLEGACYC0NTINUES",
@@ -30,6 +31,7 @@
     "NOVSW2026T3V": [],
     "S11GOWINNERGO": [],
     "SMILES27SUMN": [],
+    "SW1AQJAN2027": [],
     "SW2026XMASHOHOHO": [],
     "SWC1NTOTHELEG4CY": [],
     "SWCLEGACYC0NTINUES": [],
@@ -65,6 +67,9 @@
     "SMILES27SUMN": [
       "sw-teams"
     ],
+    "SW1AQJAN2027": [
+      "sw-teams"
+    ],
     "SW2026XMASHOHOHO": [
       "sw-teams"
     ],
@@ -86,8 +91,8 @@
   },
   "expires": {},
   "source_errors": [
-    "https://swcoupon.net/: <urlopen error [Errno -2] Name or service not known>",
-    "https://summonerswarcodes.us/: HTTP Error 526: <none>",
-    "https://swquery.net/: <urlopen error [Errno -2] Name or service not known>"
+    "swcoupon: <urlopen error [Errno -2] Name or service not known>",
+    "summonerswarcodes: HTTP Error 526: <none>",
+    "swquery: <urlopen error [Errno -2] Name or service not known>"
   ]
 }
